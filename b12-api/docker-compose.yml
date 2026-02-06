@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: b12-postgres
+    environment:
+      POSTGRES_DB: b12
+      POSTGRES_USER: b12
+      POSTGRES_PASSWORD: b12
+    ports:
+      - "5432:5432"
+    volumes:
+      - b12_pgdata:/var/lib/postgresql/data
+
+volumes:
+  b12_pgdata:
